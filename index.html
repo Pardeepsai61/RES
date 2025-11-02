@@ -14,27 +14,31 @@
     </div>
   </header>
 
-  <div class="login-container">
-    <h2>Welcome to Crave Corner</h2>
-    <div class="tabs">
-      <button id="signInTab" class="active">Sign In</button>
-      <button id="signUpTab">Sign Up</button>
+  <main>
+    <div class="login-container">
+      <h2>Welcome to Crave Corner</h2>
+
+      <!-- Tabs -->
+      <div class="tabs">
+        <button id="signInTab" class="active">Sign In</button>
+        <button id="signUpTab">Sign Up</button>
+      </div>
+
+      <!-- Sign In Form -->
+      <form id="loginForm">
+        <input type="text" id="username" placeholder="Username" required>
+        <input type="password" id="password" placeholder="Password" required>
+        <button type="submit">Sign In</button>
+      </form>
+
+      <!-- Sign Up Form -->
+      <form id="signupForm" style="display:none;">
+        <input type="text" id="newUsername" placeholder="New Username" required>
+        <input type="password" id="newPassword" placeholder="New Password" required>
+        <button type="submit">Sign Up</button>
+      </form>
     </div>
-
-    <!-- Sign In Form -->
-    <form id="loginForm">
-      <input type="text" id="username" placeholder="Username" required>
-      <input type="password" id="password" placeholder="Password" required>
-      <button type="submit">Sign In</button>
-    </form>
-
-    <!-- Sign Up Form -->
-    <form id="signupForm" style="display:none;">
-      <input type="text" id="newUsername" placeholder="New Username" required>
-      <input type="password" id="newPassword" placeholder="New Password" required>
-      <button type="submit">Sign Up</button>
-    </form>
-  </div>
+  </main>
 
   <footer class="footer">
     <p>&copy; 2025 Crave Corner. All Rights Reserved.</p>

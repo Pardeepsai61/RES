@@ -21,17 +21,13 @@
 
 </nav>
 
-    <div class="user-section">
-      <button id="logoutBtn" class="logout">Logout</button>
+   <div class="user-section">
+      <button class="logout" onclick="logout()">Logout</button>
     </div>
   </header>
 
   <!-- Animated Food Background -->
   <section class="home-animation">
-    <div class="floating-food" style="top:10%; left:5%;"><img src="food1.png" onerror="this.outerHTML='🍛';"></div>
-    <div class="floating-food" style="top:60%; left:55%;"><img src="food2.png" onerror="this.outerHTML='🍲';"></div>
-    <div class="floating-food" style="top:70%; left:20%;"><img src="food3.png" onerror="this.outerHTML='🥘';"></div>
-    <div class="floating-food" style="top:10%; left:75%;"><img src="food4.png" onerror="this.outerHTML='🍽️';"></div>
     <h1 class="home-title">Welcome to Crave Corner</h1>
     <p class="home-subtitle">Hii!! Satisfy your cravings here.</p>
   </section>
@@ -41,19 +37,6 @@
     <p>&copy; 2025 Crave Corner. All rights reserved.</p>
   </footer>
 
-  <script>
-    const username = localStorage.getItem("username");
-    if (!username) {
-      window.location.href = "index.html"; 
-    }
-    document.getElementById("welcomeUser").innerText = "Welcome, " + username;
-    document.getElementById("userName").innerText = username;
-
-    document.getElementById("logoutBtn").addEventListener("click", () => {
-      localStorage.removeItem("username");
-      localStorage.removeItem("password");
-      window.location.href = "index.html";
-    });
-  </script>
+  <script src="script.js"></script>
 </body>
 </html>
